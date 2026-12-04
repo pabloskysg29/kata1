@@ -51,4 +51,4 @@ Se ha realizado una implementación de la kata,
 sin repeticiones adicionales.
 
 ## Vídeo explicativo
-Pendiente de añadir el enlace al vídeo.
+https://youtu.be/Mxso_7ZzvjE
