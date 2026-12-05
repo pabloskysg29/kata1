@@ -52,3 +52,9 @@ sin repeticiones adicionales.
 
 ## Vídeo explicativo
 https://youtu.be/Mxso_7ZzvjE
+
+## Autor
+
+Pablo Santana González
+
+Universidad de Las Palmas de Gran Canaria
